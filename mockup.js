@@ -23,6 +23,19 @@
   const toast = document.getElementById("toast");
   const navToggle = document.querySelector(".nav-toggle");
   const mobileNav = document.getElementById("mobile-nav");
+  const demoBar = document.querySelector(".demo-bar");
+
+  function syncDemoBarHeight() {
+    if (!demoBar) return;
+    const height = Math.ceil(demoBar.getBoundingClientRect().height);
+    root.style.setProperty("--demo-bar-height", `${height}px`);
+  }
+
+  syncDemoBarHeight();
+  window.addEventListener("resize", syncDemoBarHeight);
+  if (window.ResizeObserver && demoBar) {
+    new ResizeObserver(syncDemoBarHeight).observe(demoBar);
+  }
 
   function applyCopy(theme) {
     const pack = copies[theme] || copies.b;
@@ -46,7 +59,10 @@
   }
 
   buttons.forEach((btn) => {
-    btn.addEventListener("click", () => setTheme(btn.dataset.themeBtn));
+    btn.addEventListener("click", () => {
+      setTheme(btn.dataset.themeBtn);
+      requestAnimationFrame(syncDemoBarHeight);
+    });
   });
 
   const saved = localStorage.getItem("acex-mockup-theme");
