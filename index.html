@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="b">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AceX — макет сайта</title>
+  <meta name="robots" content="noindex,nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="demo-bar" role="region" aria-label="Переключатель дизайна">
+    <div class="demo-bar__left">
+      <strong>AceX · макет</strong>
+      <span class="demo-bar__note">Демонстрационные материалы · не финальный сайт</span>
+    </div>
+    <div class="demo-bar__switch" role="group" aria-label="Вариант дизайна">
+      <span class="demo-bar__label">Дизайн:</span>
+      <button type="button" class="demo-switch is-active" data-theme-btn="b" aria-pressed="true">Б · спортивный</button>
+      <button type="button" class="demo-switch" data-theme-btn="v" aria-pressed="false">В · семейный</button>
+    </div>
+  </div>
+
+  <header class="top">
+    <div class="announce" data-copy="announce">Открытие в декабре · оставьте заявку, мы сообщим о старте записи</div>
+    <div class="nav-wrap">
+      <a class="logo" href="#top" aria-label="AceX — на главную">AceX</a>
+      <nav class="nav" aria-label="Основное меню">
+        <a href="#directions">Направления</a>
+        <a href="#coaches">Тренеры</a>
+        <a href="#prices">Цены</a>
+        <a href="#kids">Детская школа</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="link-quiet" href="#cabinet">Личный кабинет</a>
+        <a class="btn btn-primary" href="#book">Забронировать</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Меню">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#directions">Направления</a>
+      <a href="#coaches">Тренеры</a>
+      <a href="#prices">Цены</a>
+      <a href="#kids">Детская школа</a>
+      <a href="#contacts">Контакты</a>
+      <a href="#cabinet">Личный кабинет</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__media" aria-hidden="true">
+        <img class="hero__photo" src="./images/hero.jpg" alt="" />
+        <div class="hero__glow"></div>
+      </div>
+      <div class="hero__content">
+        <p class="hero__eyebrow" data-copy="eyebrow">Теннисный клуб · Стерлитамак</p>
+        <h1 data-copy="hero-title">Большой теннис в центре внимания</h1>
+        <p class="hero__lead" data-copy="hero-lead">Корты, тренеры и понятная запись. Падел и настольный теннис — рядом.</p>
+        <div class="hero__cta">
+          <a class="btn btn-primary btn-lg" href="#book">Забронировать корт</a>
+          <a class="btn btn-ghost btn-lg" href="#learn">Начать играть с тренером</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="audience" id="start" aria-label="С чего начать">
+      <div class="section-head">
+        <h2 data-copy="audience-title">Как хотите начать?</h2>
+        <p data-copy="audience-lead">Три понятных входа — без лишних шагов.</p>
+      </div>
+      <div class="audience__grid">
+        <a class="audience__item" href="#book">
+          <span class="audience__kicker">Уже играете</span>
+          <strong>Забронировать корт</strong>
+          <span>Выберите время — свободный корт назначим автоматически.</span>
+        </a>
+        <a class="audience__item" href="#learn">
+          <span class="audience__kicker">С нуля</span>
+          <strong>Научиться играть</strong>
+          <span>Пробная или индивидуальная тренировка с тренером.</span>
+        </a>
+        <a class="audience__item" href="#kids">
+          <span class="audience__kicker">Для родителей</span>
+          <strong>Записать ребёнка</strong>
+          <span>Короткая заявка — подберём группу вместе.</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="directions" id="directions">
+      <div class="section-head">
+        <h2>Направления</h2>
+        <p>Большой теннис — основа клуба. Остальные направления дополняют.</p>
+      </div>
+      <div class="directions__list">
+        <article class="direction direction--main">
+          <div class="direction__visual">
+            <img src="./images/tennis.jpg" alt="" />
+          </div>
+          <div class="direction__body">
+            <p class="tag">Основное</p>
+            <h3>Большой теннис</h3>
+            <p>Аренда 60 / 90 / 120 минут, тренировки и подготовка к игре.</p>
+            <a class="text-link" href="#book">Записаться</a>
+          </div>
+        </article>
+        <article class="direction">
+          <div class="direction__visual">
+            <img src="./images/padel.jpg" alt="" />
+          </div>
+          <div class="direction__body">
+            <h3>Падел</h3>
+            <p>Динамичная игра на падел-корте для компаний и новичков.</p>
+            <a class="text-link" href="#book">Записаться</a>
+          </div>
+        </article>
+        <article class="direction">
+          <div class="direction__visual">
+            <img src="./images/table.jpg" alt="" />
+          </div>
+          <div class="direction__body">
+            <h3>Настольный теннис</h3>
+            <p>Столы для игры и тренировок — от 30 минут.</p>
+            <a class="text-link" href="#book">Записаться</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="prices" id="prices">
+      <div class="section-head">
+        <h2>Цены и форматы</h2>
+        <p>Точная стоимость при записи. Здесь — ориентиры после утверждения клубом.</p>
+      </div>
+      <div class="prices__grid">
+        <div class="price-block">
+          <h3>Аренда</h3>
+          <p>Гибкая сетка по направлениям и времени суток.</p>
+          <p class="price-block__note">Суммы появятся после утверждения тарифов</p>
+        </div>
+        <div class="price-block">
+          <h3>Тренировки</h3>
+          <p>Индивидуальные, парные, группы взрослых и детей, пробные занятия.</p>
+        </div>
+        <div class="price-block">
+          <h3>Абонементы</h3>
+          <p>Часы аренды, занятия, детские абонементы, карты, сертификаты.</p>
+        </div>
+      </div>
+      <a class="btn btn-secondary" href="#book">Перейти к записи</a>
+    </section>
+
+    <section class="coaches" id="coaches">
+      <div class="section-head">
+        <h2>Тренеры</h2>
+        <p>Фото и имена демонстрационные. Заменим на материалы AceX после передачи клубом.</p>
+      </div>
+      <div class="coaches__grid">
+        <article class="coach">
+          <div class="coach__photo"><img src="./images/coach-1.jpg" alt="" /></div>
+          <h3>Имя тренера</h3>
+          <p>Большой теннис · взрослые и дети</p>
+          <a class="btn btn-ghost" href="#book">Записаться</a>
+        </article>
+        <article class="coach">
+          <div class="coach__photo"><img src="./images/coach-2.jpg" alt="" /></div>
+          <h3>Имя тренера</h3>
+          <p>Падел · группы</p>
+          <a class="btn btn-ghost" href="#book">Записаться</a>
+        </article>
+        <article class="coach">
+          <div class="coach__photo"><img src="./images/coach-3.jpg" alt="" /></div>
+          <h3>Имя тренера</h3>
+          <p>Настольный теннис</p>
+          <a class="btn btn-ghost" href="#book">Записаться</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="kids" id="kids">
+      <div class="kids__inner">
+        <div>
+          <p class="tag">Детская школа</p>
+          <h2>Запишите ребёнка без лишних анкет</h2>
+          <p>Оставьте имя и телефон — тренер свяжется и подберёт группу. Онлайн-запись на занятия подключится после открытия.</p>
+          <a class="btn btn-primary" href="#lead">Оставить заявку</a>
+        </div>
+        <div class="kids__panel" aria-hidden="true">
+          <img src="./images/kids.jpg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section class="infra" id="infra">
+      <div class="section-head">
+        <h2>Клуб и атмосфера</h2>
+        <p>Демонстрационные стоковые фото. Реальные корты AceX подставим после съёмки.</p>
+      </div>
+      <div class="infra__strip">
+        <div class="infra__shot"><img src="./images/infra-1.jpg" alt="" /></div>
+        <div class="infra__shot"><img src="./images/infra-2.jpg" alt="" /></div>
+        <div class="infra__shot"><img src="./images/infra-3.jpg" alt="" /></div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="section-head">
+        <h2>Частые вопросы</h2>
+      </div>
+      <div class="faq__list">
+        <details open>
+          <summary>Как записаться впервые?</summary>
+          <p>Выберите направление и нажмите «Забронировать». Откроется форма записи клуба. До открытия можно оставить заявку — мы свяжемся.</p>
+        </details>
+        <details>
+          <summary>Можно ли отменить запись самостоятельно?</summary>
+          <p>Да, не позднее чем за 12 часов до начала — в личном кабинете сервиса записи. Ближе к визиту — через администратора.</p>
+        </details>
+        <details>
+          <summary>Нужен ли отдельный пароль AceX?</summary>
+          <p>Нет. Личный кабинет — в сервисе записи клуба, ссылка будет в шапке сайта.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="lead" id="lead">
+      <div class="lead__inner">
+        <div>
+          <h2>Скоро открытие AceX</h2>
+          <p>Оставьте контакты — расскажем о старте записи и ответим на вопросы.</p>
+        </div>
+        <form class="lead__form" action="#" method="post" onsubmit="return false;">
+          <label>
+            Имя
+            <input type="text" name="name" placeholder="Как к вам обращаться" autocomplete="name" />
+          </label>
+          <label>
+            Телефон
+            <input type="tel" name="phone" placeholder="+7" autocomplete="tel" />
+          </label>
+          <label>
+            Направление
+            <select name="direction">
+              <option>Большой теннис</option>
+              <option>Падел</option>
+              <option>Настольный теннис</option>
+            </select>
+          </label>
+          <label>
+            Интерес
+            <select name="interest">
+              <option>Аренда</option>
+              <option>Обучение</option>
+              <option>Детская школа</option>
+              <option>Абонементы</option>
+              <option>Информация об открытии</option>
+            </select>
+          </label>
+          <label class="check">
+            <input type="checkbox" name="consent" />
+            <span>Согласие на обработку персональных данных (текст утвердит клуб)</span>
+          </label>
+          <button class="btn btn-primary btn-lg" type="submit">Отправить заявку</button>
+          <p class="form-note">Макет: заявка никуда не отправляется.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="contacts" id="contacts">
+      <div class="contacts__grid">
+        <div>
+          <h2>Контакты</h2>
+          <p class="contacts__addr">Стерлитамак<br />ул. Салтыкова-Щедрина, 1е<br /><span class="muted">Адрес уточняется у клуба</span></p>
+          <p class="muted">Телефон, Telegram, MAX, VK и e-mail появятся по мере готовности. Нерабочие ссылки не показываем.</p>
+          <div class="contacts__cta">
+            <a class="btn btn-primary" href="#lead">Обратный звонок</a>
+            <a class="btn btn-ghost" href="#book" id="book">Открыть запись</a>
+          </div>
+        </div>
+        <div class="contacts__map" aria-label="Карта — заглушка">
+          <span>Карта появится после утверждения адреса</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">AceX</div>
+    <div class="footer__cols">
+      <div>
+        <strong>Разделы</strong>
+        <a href="#directions">Направления</a>
+        <a href="#prices">Цены</a>
+        <a href="#kids">Детская школа</a>
+      </div>
+      <div>
+        <strong>Документы</strong>
+        <a href="#">Политика ПД</a>
+        <a href="#">Правила посещения</a>
+        <a href="#">Условия отмены</a>
+      </div>
+      <div>
+        <strong>Сервис</strong>
+        <a href="#cabinet" id="cabinet">Личный кабинет</a>
+        <a href="#lead">Заявка</a>
+        <a href="#learn" id="learn">Тренировка</a>
+      </div>
+    </div>
+    <p class="footer__copy">© AceX · макет для согласования дизайна</p>
+  </footer>
+
+  <div class="toast" id="toast" hidden>В финальной версии здесь откроется запись клуба</div>
+
+  <script src="./mockup.js"></script>
+</body>
+</html>

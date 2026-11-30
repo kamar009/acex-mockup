@@ -1,0 +1,5 @@
+{
+  "version": 2,
+  "name": "acex-mockup",
+  "builds": [{ "src": "**/*", "use": "@vercel/static" }]
+}
