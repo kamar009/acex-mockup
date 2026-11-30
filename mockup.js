@@ -68,23 +68,24 @@
   const saved = localStorage.getItem("acex-mockup-theme");
   setTheme(saved === "v" ? "v" : "b");
 
+  function setMobileNavOpen(open) {
+    if (!navToggle || !mobileNav) return;
+    mobileNav.classList.toggle("is-open", open);
+    mobileNav.hidden = !open;
+    navToggle.setAttribute("aria-expanded", String(open));
+    syncDemoBarHeight();
+  }
+
   if (navToggle && mobileNav) {
+    setMobileNavOpen(false);
+
     navToggle.addEventListener("click", () => {
-      const open = mobileNav.hasAttribute("hidden") === false;
-      if (open) {
-        mobileNav.hidden = true;
-        navToggle.setAttribute("aria-expanded", "false");
-      } else {
-        mobileNav.hidden = false;
-        navToggle.setAttribute("aria-expanded", "true");
-      }
+      const open = mobileNav.classList.contains("is-open");
+      setMobileNavOpen(!open);
     });
 
     mobileNav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        mobileNav.hidden = true;
-        navToggle.setAttribute("aria-expanded", "false");
-      });
+      link.addEventListener("click", () => setMobileNavOpen(false));
     });
   }
 

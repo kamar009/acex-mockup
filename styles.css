@@ -50,7 +50,7 @@ html[data-theme="v"] {
 
 html {
   scroll-behavior: smooth;
-  overflow-x: clip;
+  overflow-x: hidden;
 }
 
 body {
@@ -59,7 +59,7 @@ body {
   background: var(--bg);
   line-height: 1.5;
   padding-top: var(--demo-bar-height, 3.5rem);
-  overflow-x: clip;
+  overflow-x: hidden;
   transition: background-color var(--motion) ease, color var(--motion) ease;
 }
 
@@ -223,13 +223,13 @@ button, input, select { font: inherit; }
 }
 
 .mobile-nav {
-  display: grid;
+  display: none;
   gap: 0;
   padding: 0 0.9rem 1rem;
 }
 
-.mobile-nav[hidden] {
-  display: none !important;
+.mobile-nav.is-open {
+  display: grid;
 }
 
 .mobile-nav a {
